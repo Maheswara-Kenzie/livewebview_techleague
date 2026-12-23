@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vercel
+.env*
+/docs_agent/
+/.opencode/
+/opencode.json
+/progress.md
+/backend/target/
+backend/cert/
